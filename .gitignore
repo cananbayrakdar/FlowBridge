@@ -1,0 +1,18 @@
+# Build çıktıları: her derlemede yeniden oluşur, repoda yeri yok
+bin/
+obj/
+
+# Kişisel IDE ayarları: herkesin bilgisayarında farklıdır
+.vs/
+*.user
+
+# Gizli bilgiler: ASLA commit edilmez
+.env
+appsettings.Development.json
+
+# Claude Code kişisel ayarları
+.claude/settings.local.json
+
+# İşletim sistemi çöpleri
+Thumbs.db
+.DS_Store
